@@ -1,0 +1,20 @@
+# Binaries
+coop-menu
+coop-menu-scraper
+*.exe
+
+# Build artifacts
+dist/
+
+# Go workspace
+go.work
+go.work.sum
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
